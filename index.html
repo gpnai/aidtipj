@@ -1,38 +1,35 @@
-
 <!DOCTYPE html>
 <html lang="ko">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="google-site-verification" content="4gwhawLYRVvx7eXaZ-FAymuvUw9jK_cRb-GuMqQ-IGg" />
-  <title>SM3 보험료 산정 기준·할인 특약·실전 시뮬레이션 가이드 (2027년 대비)</title>
-  <meta name="description" content="2027년 갱신·신규 가입 대비 SM3 보험료 산정 구조, 세대별 안전사양 특약 주의사항, 가입경력 인정제도, 대물배상 한도 및 자차 자기부담금 손익분기점 시뮬레이션을 공식 제도 기준으로 정리했습니다." />
+  <title>2027 SM5 보험료 산정 구조·할인 특약·자차 손익분기점 총정리</title>
+  <meta name="description" content="2027년 기준 단종 중형차 SM5 보험료 산정 원리, 차량기준가액과 자차 가입 분기점, 첫차 운전경력 인정·대물 10억·마일리지·UBI 특약 시뮬레이션을 공식 약관과 요율 체계에 근거해 정리한 가이드입니다." />
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
   <meta property="og:type" content="article" />
   <meta property="og:locale" content="ko_KR" />
-  <meta property="og:title" content="SM3 보험료 산정 기준·할인 특약·실전 시뮬레이션 가이드 (2027년 대비)" />
-  <meta property="og:description" content="SM3 차량가액·등급 원리부터 첫차 경력인정, 마일리지·UBI 복리 할인 계산, 자차 20% 자기부담금과 물적할증 200만원 분기점까지 한눈에 확인하세요." />
-  <meta property="article:published_time" content="2026-12-21" />
-  <meta property="article:modified_time" content="2026-12-21" />
+  <meta property="og:title" content="2027 SM5 보험료 산정 구조·할인 특약·자차 손익분기점 총정리" />
+  <meta property="og:description" content="SM5 세대별 단종 특성, 자차 자기부담금 20%(20만~50만 원)·물적할증 200만 원 분기점, 종피보험자 경력 인정 및 대물 2억 vs 10억 실전 시뮬레이션 안내." />
+  <meta property="article:published_time" content="2026-12-21T09:00:00+09:00" />
+  <meta property="article:modified_time" content="2026-12-21T09:00:00+09:00" />
   <style>
     :root {
       --bg: #f8fafc;
       --surface: #ffffff;
-      --text: #1e293b;
+      --text: #0f172a;
       --muted: #475569;
-      --border: #cbd5e1;
-      --accent: #0f4c81;
+      --border: #e2e8f0;
+      --accent: #1d4ed8;
       --accent-soft: #eff6ff;
       --warn-bg: #fffbeb;
       --warn-border: #f59e0b;
     }
     * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
     body {
       margin: 0;
-      padding: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Malgun Gothic", sans-serif;
-      line-height: 1.72;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif;
+      line-height: 1.7;
       color: var(--text);
       background: var(--bg);
       word-break: keep-all;
@@ -40,100 +37,92 @@
     .container {
       max-width: 920px;
       margin: 0 auto;
-      padding: 24px 16px 48px;
+      padding: 24px 18px 48px;
     }
-    header.page-header, main, footer.page-footer {
+    header.page-header {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 24px;
+      border-radius: 12px;
+      padding: 28px 24px;
       margin-bottom: 20px;
     }
-    .kicker {
-      display: inline-block;
-      font-size: 0.85rem;
-      font-weight: 700;
-      color: var(--accent);
-      background: var(--accent-soft);
-      padding: 4px 10px;
-      border-radius: 999px;
-      margin-bottom: 10px;
-    }
-    h1 {
-      margin: 0 0 14px;
-      font-size: clamp(1.45rem, 2.8vw, 2rem);
-      line-height: 1.35;
-      color: #0f172a;
-    }
     .meta-row {
-      font-size: 0.9rem;
-      color: var(--muted);
-      margin-bottom: 18px;
       display: flex;
       flex-wrap: wrap;
       gap: 12px;
+      font-size: 0.875rem;
+      color: var(--muted);
+      margin-bottom: 10px;
     }
-    .summary-box {
+    h1 {
+      margin: 0 0 16px;
+      font-size: clamp(1.5rem, 3vw, 2.05rem);
+      line-height: 1.3;
+      letter-spacing: -0.02em;
+    }
+    .bluf-box {
       background: var(--accent-soft);
       border-left: 4px solid var(--accent);
       padding: 16px 18px;
-      border-radius: 6px;
-      margin: 0;
+      border-radius: 0 8px 8px 0;
+      font-size: 0.98rem;
     }
-    .summary-box strong {
-      display: block;
-      margin-bottom: 6px;
-      color: #0f172a;
+    .bluf-box strong {
+      color: var(--accent);
     }
     nav.toc {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 18px 22px;
-      margin-bottom: 20px;
+      border-radius: 12px;
+      padding: 18px 24px;
+      margin-bottom: 24px;
     }
     nav.toc h2 {
       margin: 0 0 10px;
-      padding: 0;
-      border: 0;
       font-size: 1.05rem;
+      border: none;
+      padding: 0;
     }
     nav.toc ol {
       margin: 0;
       padding-left: 20px;
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
       gap: 6px 18px;
     }
     nav.toc a {
       color: var(--accent);
       text-decoration: none;
-      font-size: 0.95rem;
+      font-size: 0.94rem;
     }
-    nav.toc a:hover { text-decoration: underline; }
-    section {
-      margin-bottom: 34px;
+    nav.toc a:hover {
+      text-decoration: underline;
     }
-    section:last-child { margin-bottom: 0; }
+    main article section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 26px 24px;
+      margin-bottom: 20px;
+    }
     h2 {
+      margin: 0 0 14px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--border);
       font-size: 1.32rem;
-      color: #0f172a;
-      margin: 0 0 12px;
-      padding-bottom: 8px;
-      border-bottom: 2px solid #e2e8f0;
+      line-height: 1.35;
     }
     h3 {
+      margin: 22px 0 10px;
       font-size: 1.08rem;
-      color: #0f172a;
-      margin: 22px 0 8px;
+      color: #1e293b;
     }
     p { margin: 0 0 12px; }
-    ul, ol { margin: 0 0 14px; padding-left: 22px; }
+    ul, ol { margin: 0 0 14px; padding-left: 20px; }
     li { margin-bottom: 6px; }
     .table-wrap {
       width: 100%;
       overflow-x: auto;
-      -webkit-overflow-scrolling: touch;
       margin: 14px 0 18px;
       border: 1px solid var(--border);
       border-radius: 8px;
@@ -142,80 +131,94 @@
       width: 100%;
       border-collapse: collapse;
       min-width: 580px;
-      font-size: 0.93rem;
+      font-size: 0.92rem;
       background: var(--surface);
     }
     th, td {
       padding: 11px 12px;
-      border-bottom: 1px solid #e2e8f0;
-      border-right: 1px solid #e2e8f0;
+      border-bottom: 1px solid var(--border);
+      border-right: 1px solid var(--border);
       text-align: left;
       vertical-align: top;
     }
-    th:last-child, td:last-child { border-right: 0; }
-    tr:last-child td { border-bottom: 0; }
+    th:last-child, td:last-child { border-right: none; }
+    tr:last-child td { border-bottom: none; }
     thead th {
       background: #f1f5f9;
-      color: #0f172a;
       font-weight: 700;
+      color: #0f172a;
     }
     dl {
-      margin: 12px 0 18px;
-      border: 1px solid #e2e8f0;
+      margin: 14px 0;
+      border: 1px solid var(--border);
       border-radius: 8px;
-      padding: 14px 16px;
-      background: #fcfcfd;
+      padding: 14px 18px;
+      background: #fcfdff;
     }
     dt {
       font-weight: 700;
-      color: #0f172a;
       margin-top: 10px;
+      color: #0f172a;
     }
     dt:first-child { margin-top: 0; }
     dd {
-      margin: 4px 0 0 0;
+      margin: 4px 0 10px 0;
       color: var(--muted);
-    }
-    .callout {
-      background: var(--warn-bg);
-      border-left: 4px solid var(--warn-border);
-      padding: 14px 16px;
-      border-radius: 6px;
-      margin: 14px 0;
-      font-size: 0.95rem;
     }
     .sim-card {
       border: 1px solid var(--border);
-      border-radius: 8px;
+      border-radius: 10px;
       padding: 18px;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
       background: #fcfdff;
     }
-    .sim-card h3 { margin-top: 0; color: var(--accent); }
-    .faq-item {
-      border-bottom: 1px solid #e2e8f0;
-      padding: 14px 0;
+    .sim-card h3 {
+      margin-top: 0;
+      color: var(--accent);
     }
-    .faq-item:last-child { border-bottom: 0; padding-bottom: 0; }
-    .faq-item h3 { margin: 0 0 6px; font-size: 1.05rem; }
-    .verify-tag {
+    .note-box {
+      background: var(--warn-bg);
+      border-left: 4px solid var(--warn-border);
+      padding: 12px 16px;
+      border-radius: 0 8px 8px 0;
+      font-size: 0.92rem;
+      margin: 14px 0;
+    }
+    .check-placeholder {
       display: inline-block;
-      background: #fef3c7;
-      color: #92400e;
-      font-weight: 600;
+      background: #f1f5f9;
+      border: 1px dashed #94a3b8;
       padding: 1px 6px;
       border-radius: 4px;
-      font-size: 0.9em;
+      font-size: 0.88em;
+      color: #334155;
+      font-weight: 600;
+    }
+    .faq-item {
+      padding: 14px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .faq-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .faq-item h3 {
+      margin: 0 0 8px;
+      font-size: 1.04rem;
     }
     footer.page-footer {
-      font-size: 0.88rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px 24px;
+      font-size: 0.875rem;
       color: var(--muted);
     }
+    footer.page-footer p { margin-bottom: 8px; }
+    footer.page-footer p:last-child { margin-bottom: 0; }
     @media (max-width: 640px) {
-      header.page-header, main, footer.page-footer, nav.toc {
-        padding: 18px 15px;
-      }
-      .sim-card { padding: 14px; }
+      .container { padding: 14px 12px 32px; }
+      header.page-header, main article section, nav.toc, footer.page-footer { padding: 18px 16px; }
     }
   </style>
   <script type="application/ld+json">
@@ -224,22 +227,22 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "name": "SM3 보험료 산정 기준·할인 특약·실전 시뮬레이션 가이드 (2027년 대비)",
-        "description": "2027년 적용 자동차보험 제도 기준 르노코리아 SM3 세대별 보험료 산정 구조, 가입경력 인정, 할인 특약 중복 적용, 자차 자기부담금 및 대물한도 시뮬레이션 안내",
+        "name": "2027 SM5 보험료 산정 구조·할인 특약·자차 손익분기점 총정리",
+        "description": "2027년 기준 단종 중형차 SM5 보험료 산정 구조, 차량기준가액 감가상각에 따른 자차 분기점, 운전경력 인정, 대물배상 한도 및 특약별 할인 시뮬레이션 안내",
         "inLanguage": "ko",
         "datePublished": "2026-12-21",
         "dateModified": "2026-12-21"
       },
       {
         "@type": "Article",
-        "headline": "SM3 보험료 산정 기준·할인 특약·실전 시뮬레이션 가이드 (2027년 대비)",
-        "description": "SM3 세대 및 트림별 보험 요율 구조와 최신 가입경력 인정제도, 특약 조합 계산, 실무 예외 기준을 정리한 정보 문서입니다.",
+        "headline": "2027 SM5 보험료 산정 구조·할인 특약·자차 손익분기점 총정리",
+        "description": "르노코리아 단종 중형 세단 SM5의 연식·트림별 보험료 결정 구조와 2026~2027년 개정 자동차보험 표준약관 및 요율 기준을 정리한 실무 안내서",
         "inLanguage": "ko",
         "datePublished": "2026-12-21",
         "dateModified": "2026-12-21",
         "author": {
           "@type": "Organization",
-          "name": "자동차보험 정보 리서치 편집팀"
+          "name": "자동차보험 제도·약관 정보 편집팀"
         }
       },
       {
@@ -247,58 +250,58 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "SM3 보험료는 연식과 트림에 따라 왜 차이가 나나요?",
+            "name": "SM5는 단종된 차량인데 2027년에도 자차(자기차량손해) 보험에 꼭 가입해야 하나요?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "자동차보험의 자기차량손해 담보는 실제 중고차 매매가가 아니라 보험개발원이 분기마다 산정하는 차량기준가액과 1~26등급 차량모델등급을 기준으로 산출되기 때문입니다. 단종 연식이 오래된 1세대 SM3는 차량가액이 낮아 자차 비중이 줄어드는 반면, 2세대 SM3 네오나 전기차 SM3 Z.E.는 부품 수급 구조와 손해율 통계 차이에 따라 모델등급 요율이 달라집니다."
+              "text": "2027년 기준 SM5는 최종 단종(2019년형 아듀·클래식) 이후 최소 8년 이상 경과해 보험개발원 차량기준가액이 낮아졌으므로, 예상 자차 보험료와 차량가액 대비 전손·자기부담금(최저 20만 원) 실익을 비교해 결정해야 합니다. 다만 차량가액이 수백만 원대로 유지되는 3세대 후기형(노바·클래식)이나 단독사고 위험이 큰 초보 운전자는 자차 가입이 유리할 수 있고, 가액이 매우 낮은 1~2세대 차량은 자차 제외가 비용 효율적일 수 있습니다."
             }
           },
           {
             "@type": "Question",
-            "name": "첫차로 중고 SM3를 살 때 부모님 차 운전경력으로 얼마나 할인받을 수 있나요?",
+            "name": "SM5 보험료를 가장 크게 줄이는 첫차 운전경력 인정 조건은 무엇인가요?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "부모님 명의 자동차보험의 운전자 범위에 포함되어 가입경력 인정대상자(종피보험자)로 등록된 기간이 3년 이상이고 피보험자 전원 무사고 요건을 충족하면, 보험가입경력요율 인하와 무사고 등급 반영을 합쳐 초기 견적 대비 약 40% 중반대(금융감독원 안내 사례 기준 약 46% 수준)까지 보험료를 낮출 수 있습니다. 군 운전병이나 장기렌터카 경력만 3년 인정받더라도 가입경력요율 100.0%에서 71.1%로 낮아져 약 28.9% 절감 효과가 발생합니다."
+              "text": "본인 명의 가입 이력이 없는 첫차 운전자는 부모님·배우자 명의 자동차보험에 종피보험자(가입경력 인정대상자)로 등록된 경력이나 군 운전병 복무, 장기렌터카 이용 경력을 최대 3년까지 합산 인정받는 것이 가장 효과적입니다. 보험개발원 참조순보험요율상 가입경력 3년 이상은 1년 미만 대비 경력요율만 28.9% 낮아지며, 직전 3년 무사고 경력까지 동시 인정되면 금융감독원 안내 사례 기준 총 46% 안팎의 절감 효과가 나타납니다."
             }
           },
           {
             "@type": "Question",
-            "name": "SM3 네오는 첨단안전장치 할인특약을 적용받을 수 있나요?",
+            "name": "공동명의로 SM5를 등록하면 보험료가 무조건 싸지고 운전경력도 자동으로 쌓이나요?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "2015년형 이후 SM3 네오에는 차체자세제어장치(ESC)와 타이어공기압자동감지장치(TPMS)가 기본 탑재되고 2017년형부터 사각지대 경보(BSW)가 추가됐으나, 대부분 손해보험사의 핵심 첨단안전장치 할인특약 기준인 순정 전방충돌방지장치(AEBS·FCWS)와 차선이탈경고장치(LDWS·LKAS)는 출고 사양에 포함되어 있지 않습니다. 따라서 가입 전 해당 보험사가 TPMS·ESC 단독 장착을 할인 대상으로 인정하는지 약관을 먼저 확인해야 합니다."
+              "text": "공동명의로 등록하더라도 지분을 보유한 것만으로 운전경력이 자동 누적되지는 않으며, 보험료가 저렴한 명의자를 기명피보험자로 지정하되 실제 운전하는 가족을 운전자 범위에 포함하고 별도로 가입경력 인정대상자(계약당 최대 2명)로 등록해야 경력이 인정됩니다. 또한 공동명의 변경 시 지분 이전 비율에 따른 취득세(승용차 7% 기준)와 추후 단독명의 전환 시 추가 이전 비용이 발생하므로 세금과 보험 절감액을 함께 따져야 합니다."
             }
           },
           {
             "@type": "Question",
-            "name": "오래된 SM3도 자기차량손해(자차) 담보를 꼭 넣어야 하나요?",
+            "name": "단종된 중형차 SM5인데도 대물배상 한도를 2억 원이 아닌 10억 원으로 설정해야 하나요?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "보험개발원 차량기준가액이 200만원 이하로 내려간 구형 SM3는 사고 시 자차 자기부담금(최저 20만원)과 향후 3년간 무사고 할인 유예·할증 손실이 수리비 실익을 역전할 수 있어 자차 제외를 검토하기도 합니다. 다만 차량가액이 300만~500만원 이상이거나 주차 중 긁힘·전손·침수·쌍방과실 분쟁에 대비해야 하는 초보 운전자라면 자차 담보를 유지하는 편이 안전합니다."
+              "text": "대물배상 한도는 내 차량(SM5)의 중고 시세가 아니라 사고 시 파손하는 상대방 차량·시설물의 배상 책임 기준이므로 5억~10억 원 이상으로 설정하는 것이 안전합니다. 자동차보험 표준약관상 대물배상은 1사고당 한도 내에서 수리비, 교환가액, 동급 최저요금 대차료, 시세하락손해를 합산 보상하며, 고가 수입차·전기차나 다중 추돌 사고에서는 2억 원 한도를 초과할 수 있는 반면 10억 원 상향에 따른 추가 보험료 비중은 매우 작습니다."
             }
           },
           {
             "@type": "Question",
-            "name": "대물배상은 2억원과 10억원 중 어떤 한도로 가입하는 것이 유리한가요?",
+            "name": "SM5 차량에도 첨단안전장치나 커넥티드 안전운전 할인 특약을 적용할 수 있나요?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "대물배상 가입 한도를 2억원에서 10억원으로 높여도 보장 배수(5배)만큼 보험료가 뛰지 않고 통상 연간 수천원~1~2만원 내외(전체 보험료의 약 1~2% 수준)만 추가되므로 10억원 설정이 유리합니다. 고가 수입차·전기차와의 추돌이나 다중 연쇄 추돌 사고가 발생하면 1사고당 배상 합산액이 2억원을 쉽게 넘기며, 초과 손해액은 운전자 개인이 전액 배상해야 합니다."
+              "text": "SM5 대부분 연식·트림은 전방충돌방지보조(AEB)나 차선이탈경고장치(LDWS)가 기본 탑재되지 않아 해당 첨단안전장치 할인 적용이 제한되지만, 내비게이션 앱(TMAP·카카오내비·네이버지도)을 연동하는 모바일 UBI 안전운전 특약은 차량 연식과 무관하게 적용할 수 있습니다. 뉴 SM5 플래티넘 이후 일부 트림에 장착된 순정 사각지대 정보시스템(BSW)의 할인 인정 여부는 보험사별 특약 약관에 따라 다르므로 가입 전 사진·사양 기준을 확인해야 합니다."
             }
           },
           {
             "@type": "Question",
-            "name": "SM3 접촉사고 수리비가 100만원 미만일 때 자차 보험처리를 하는 게 좋을까요?",
+            "name": "물적사고 할증기준금액을 200만 원으로 설정하면 200만 원 이하 자차 수리 시 보험료가 전혀 안 오르나요?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "물적사고 할증기준금액을 200만원으로 설정했더라도 수리비 80만원을 자차로 처리하면 최저 자기부담금 20만원을 본인이 내고 보험금은 60만원만 지급되는 반면, 사고점수 0.5점이 부과되어 향후 3년간 무사고 할인이 유예됩니다. 3년 내 소액 사고가 1건 더 발생하면 1등급 할증과 사고건수별 특성요율 인상까지 겹치므로, 예상 3년 보험료 상승분과 자기부담금을 합산해 자비 수리 또는 환입제도 활용 여부를 비교해야 합니다."
+              "text": "물적사고 할증기준금액 200만 원 이하로 보험금이 지급되면 할인·할증 등급 점수는 0.5점이 부과되어 단일 사고만으로 등급이 하락하지는 않지만, 무사고 할인 미적용과 직전 3년 사고건수별 특성요율(건수 할증)이 별도로 작동해 갱신 보험료가 인상될 수 있습니다. 또한 자기부담금 20%(최고 50만 원) 조건에서는 총 수리비 250만 원(자기부담금 50만 원 차감 후 보험사 지급액 200만 원)이 1점 할증 여부를 가르는 실질 분기점이 됩니다."
             }
           },
           {
             "@type": "Question",
-            "name": "가족이나 지인이 오늘 당장 내 SM3를 운전해야 하면 운전자 범위 변경만으로 보상되나요?",
+            "name": "보험 기간 도중에 운전자 범위를 변경하거나 마일리지·자녀할인 특약을 추가하면 언제부터 효력이 발생하나요?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "기존 자동차보험의 운전자 범위 확대나 일반 단기운전자확대특약은 원칙적으로 신청 및 차액 보험료 납입 당일 24시(다음 날 0시)부터 효력이 발생하므로 당일 운전 시 무보험 상태가 됩니다. 당일 즉시 운전이 필요할 때는 보험사가 지원하는 실시간 임시운전자특약 가능 여부를 확인하거나, 운전할 사람이 직접 가입 즉시 효력이 시작되는 원데이자동차보험을 이용해야 합니다."
+              "text": "운전자 범위·연령 한정 변경은 변경을 요청하고 추가 보험료 정산 또는 배서 절차를 완료한 시점(통상 지정 변경일 0시 또는 배서 접수 완료 즉시·익일 기준, 약관 및 채널별 상이) 이후 사고부터 적용되며, 과거 사고에는 소급되지 않습니다. 반면 마일리지 후할인 등록이나 자녀할인·가입경력 사후 인정은 보험기간 중 증빙서류를 제출하면 약관 기준에 따라 잔여 기간 일할 계산 또는 과납 보험료 환급으로 반영받을 수 있습니다."
             }
           }
         ]
@@ -310,404 +313,414 @@
 <body>
   <div class="container">
     <header class="page-header">
-      <span class="kicker">2027년 적용 자동차보험 제도·실무 가이드</span>
-      <h1>SM3 보험료 산정 기준·할인 특약·실전 시뮬레이션</h1>
       <div class="meta-row">
-        <span>최신 확인 기준일: <time datetime="2026-12-21" data-auto-date="latest">2026년 12월 21일</time></span>
-        <span>적용 대상: 2027년 신규 가입 및 만기 갱신 대비</span>
-        <span>차종: 르노코리아 SM3 전 세대(N17·L38·Z.E.)</span>
+        <span>문서 기준일: <time datetime="2026-12-21" data-auto-date="latest">2026년 12월 21일</time></span>
+        <span>적용 대상: 2027년도 자동차보험 가입·갱신 기준</span>
+        <span>대상 차종: 르노코리아(구 르노삼성) SM5 전 세대</span>
       </div>
-      <div class="summary-box">
-        <strong>핵심 결론 요약 (Executive Summary)</strong>
-        SM3 보험료는 단종 연식에 따른 낮은 차량기준가액 덕분에 자차 비중은 완만한 편이나, 가입자의 운전경력(최대 3년 인정), 우량할인·불량할증 등급(1Z~29P), 운전자 범위 및 마일리지·UBI 특약 조합에 따라 최종 납입액이 최대 40% 이상 차이 납니다. 특히 SM3 네오는 순정 전방충돌방지(AEBS)·차선이탈경고(LDWS)가 미탑재되어 첨단안전장치 특약 오인 가입을 피해야 하며, 자차 자기부담금 20%(20만~50만원)와 물적사고 할증기준금액 200만원 분기점을 이해하면 불필요한 3년 할증을 막을 수 있습니다.
+      <h1>2027 SM5 보험료 산정 구조·할인 특약·자차 손익분기점 총정리</h1>
+      <div class="bluf-box" role="note" aria-label="핵심 결론 요약">
+        <strong>핵심 요약:</strong> 2027년 기준 단종 8년 차 이상에 접어든 SM5 보험료는 차량 자체의 감가상각보다 <strong>운전자 가입경력요율(최대 28.9% 차이)·할인할증등급(1Z~29P)·특약 조합</strong>이 절대적인 비중을 차지합니다. SM5 보유자는 차량기준가액 하락에 따른 <strong>자기차량손해(자차) 가입 손익분기점</strong>을 먼저 점검하고, 대물배상 한도는 10억 원으로 유지한 채 <strong>가입경력 인정·모바일 내비게이션 UBI·마일리지 특약</strong>을 결합하는 전략이 가장 효율적입니다.
       </div>
     </header>
 
     <nav class="toc" aria-label="문서 목차">
-      <h2>문서 목차</h2>
+      <h2>목차</h2>
       <ol>
-        <li><a href="#sec-sm3-structure">1. SM3 세대·트림별 보험료 산정 구조와 차량모델등급</a></li>
-        <li><a href="#sec-driver-rating">2. 연령·운전경력·무사고 등급(1Z~29P) 할인·할증 원리</a></li>
-        <li><a href="#sec-discounts">3. 주요 할인 특약 요건·할인율 범위 및 SM3 주의사항</a></li>
-        <li><a href="#sec-practical-rules">4. 실무 분쟁·예외 기준 (명의·자기부담금·중도변경·수입차)</a></li>
-        <li><a href="#sec-simulations">5. 조건 변경 전·후 실전 시뮬레이션 3건</a></li>
+        <li><a href="#sec-overview">1. SM5 보험료 산정 구조와 할인·할증 원리</a></li>
+        <li><a href="#sec-sm5-specs">2. SM5 세대별 단종 특성과 차량기준가액·모델등급</a></li>
+        <li><a href="#sec-discounts">3. 2027 SM5 적용 가능 주요 할인 특약 비교표</a></li>
+        <li><a href="#sec-disputes">4. 실무 분쟁·예외 기준 및 2026~2027 약관 개편</a></li>
+        <li><a href="#sec-simulations">5. 조건 변경 전/후 초세분화 실전 시뮬레이션 3건</a></li>
         <li><a href="#sec-faq">6. 자주 묻는 질문 (FAQ)</a></li>
-        <li><a href="#sec-sources">7. 공식 제도·법령 근거 및 참고 출처</a></li>
       </ol>
     </nav>
 
     <main>
       <article>
-        <section id="sec-sm3-structure">
-          <h2>1. SM3 세대·트림별 보험료 산정 구조와 차량모델등급</h2>
-          <p>SM3의 자동차보험료는 차량 가격이나 배기량(1,500cc~1,600cc)만으로 결정되지 않고, 보험개발원이 분기마다 산정하는 차량기준가액과 1~26등급 차량모델등급(손상성·수리성·손해율)을 토대로 차등 계산됩니다. 단종 이후 중고차로 거래되는 비중이 높아 연식별 차량가액 감가와 부품 수급 여건이 자기차량손해(자차) 담보에 직접적인 차이를 만듭니다.</p>
+        <section id="sec-overview">
+          <h2>1. SM5 보험료 산정 구조와 할인·할증 원리</h2>
+          <p>SM5 보험료는 차량의 손해율·기준가액을 반영하는 차량 요인(자차 중심)과 운전자의 연령·운전경력·사고이력을 반영하는 인적 요인(전 담보 공통)이 곱해져 산출됩니다. 특히 차량가액이 낮아진 단종 중형 세단 SM5는 대인·대물배상 등 책임·배상 담보 비중이 크므로, 운전자의 가입경력과 무사고 등급 관리가 보험료 총액을 좌우합니다.</p>
 
-          <p>보험개발원의 차량모델등급 제도는 사고 시 차량이 얼마나 쉽게 파손되는지와 수리비·부품비가 얼마나 드는지를 평가해 1등급부터 26등급까지 나눕니다. 26등급에 가까울수록 수리성이 우수해 자차 보험료가 낮아지며, 1~5등급(고위험 구간)은 1등급당 약 10%, 6~26등급은 1등급당 약 5%의 자차 요율 차이가 발생합니다.</p>
+          <h3>가입경력요율과 할인·할증등급(1Z~29P) 구조</h3>
+          <p>자동차보험은 최초 가입자의 사고 위험을 반영해 1년 미만 경력자에게 가장 높은 요율을 부과하고, 경력 3년 이상부터 기본 요율로 낮추는 가입경력요율 제도를 운영합니다. 동시에 사고 실적에 따라 1Z등급부터 29P등급까지 29개 등급으로 나누어 무사고 시 매년 1등급씩 상향(할인), 사고 시 할증 점수에 따라 등급을 하향(할증)합니다.</p>
 
           <div class="table-wrap">
             <table>
               <thead>
                 <tr>
-                  <th>SM3 세대 및 모델 구분</th>
-                  <th>생산·출고 시기</th>
-                  <th>파워트레인·주요 특징</th>
-                  <th>보험 산정 시 핵심 체크포인트</th>
+                  <th>구분 항목</th>
+                  <th>적용 체계 및 기준</th>
+                  <th>요율·보험료 영향도 (공식 기준)</th>
+                  <th>비고 및 실무 포인트</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <td>1세대 SM3 / 뉴 제너레이션 / CE (N17)</td>
-                  <td>2002년 9월 ~ 2011년 3월</td>
-                  <td>1.5L / 1.6L 가솔린 (수동 5단·자동 4단)</td>
-                  <td>차량기준가액이 낮아 자차 실익(최저 자기부담금 20만원 대비) 검토 필요</td>
+                  <td><strong>보험가입경력요율</strong><br />(참조순보험요율 기준)</td>
+                  <td>1년 미만 / 1년 / 2년 / 3년 이상</td>
+                  <td>1년 미만 100.0% → 1년 79.7% → 2년 72.7% → 3년 이상 71.1%</td>
+                  <td>3년 이상 인정 시 경력요율만 약 28.9% 인하(보험개발원 참조순보험요율·금융감독원 안내 기준)</td>
                 </tr>
                 <tr>
-                  <td>2세대 뉴 SM3 (L38 전기형)</td>
-                  <td>2009년 7월 ~ 2014년 4월</td>
-                  <td>1.6L 가솔린 (Xtronic CVT 무단변속기)</td>
-                  <td>대인·대물 비중이 높으며, 초기 연식은 ESC 미장착 트림 존재 여부 확인</td>
+                  <td><strong>우량할인·불량할증등급</strong></td>
+                  <td>1Z ~ 29P (최초 가입 시 11Z 시작)</td>
+                  <td>1등급 하락 시 보험료 약 7.1% 안팎 인상(18년 무사고 시 보호등급 P 부여)</td>
+                  <td>Z(Zero), F(Five, 0.5점 반영 중간단계), P(Protection, 1점 이하 사고 시 등급 유지)</td>
                 </tr>
                 <tr>
-                  <td>2세대 SM3 네오 (L38 후기형)</td>
-                  <td>2014년 4월 ~ 2019년 말 단종</td>
-                  <td>1.6L 가솔린·1.5L dCi 디젤(2016~2018)</td>
-                  <td>2015년형부터 ESC·TPMS 기본화, 2017년형 BSW 추가 (AEBS·LDWS 미탑재)</td>
+                  <td><strong>사고건수별 특성요율</strong></td>
+                  <td>직전 3년간 사고 발생 건수 평가</td>
+                  <td>등급과 별개로 무사고 할인 미적용 및 건수 할증 추가 부과</td>
+                  <td>0.5점 소액 물적사고 1건도 건수 할증으로 갱신 보험료 인상 유발 가능</td>
                 </tr>
                 <tr>
-                  <td>SM3 Z.E. (준중형 전기차)</td>
-                  <td>2013년 ~ 2020년 단종</td>
-                  <td>전기모터·고전압 배터리 탑재</td>
-                  <td>전기차 배터리 특약(교체비용 보상 등) 및 긴급견인 거리 특약 확인 필수</td>
+                  <td><strong>차량모델등급</strong><br />(자기차량손해)</td>
+                  <td>1등급(최고 할증) ~ 26등급(최고 할인)</td>
+                  <td>참조요율 기준 1등급 200% ~ 16등급 100% ~ 26등급 50%</td>
+                  <td>SM5 연식·세부 모델별 최신 등급은 <span class="check-placeholder">[직접 확인 필요: 보험개발원 차량모델등급 조회]</span></td>
                 </tr>
               </tbody>
             </table>
           </div>
 
-          <div class="callout">
-            <strong>차량모델등급 및 차량기준가액 확정 수치 안내:</strong> SM3의 연식·세부 트림별 최신 차량모델등급과 분기별 차량기준가액은 손해율 통계에 따라 매년·분기마다 변동됩니다. 본 문서에서는 검증되지 않은 등급을 임의로 추정하지 않으며, 실제 가입 전 <span class="verify-tag">[직접 확인 필요: 보험개발원 차량모델등급 조회]</span> 및 <span class="verify-tag">[직접 확인 필요: 보험개발원 차량기준가액 조회]</span>를 통해 본인 차량번호·연식의 확정 값을 확인하시기 바랍니다.
+          <div class="note-box">
+            <strong>경력 단절 무사고자 구제 기준:</strong> 과거 3년 이상 본인 명의 자동차보험 미가입(경력 단절) 시 일괄 11등급으로 초기화되던 제도가 개선되어, 장기 무사고 경력자가 재가입할 때는 과거 무사고 기간을 반영한 우량등급 승계가 적용됩니다(금융위원회 자동차보험 경력인정기준 개선안).
           </div>
         </section>
 
-        <section id="sec-driver-rating">
-          <h2>2. 연령·운전경력·무사고 등급(1Z~29P) 할인·할증 원리</h2>
-          <p>같은 연식의 SM3라도 운전자의 연령 한정 조건, 보험가입경력(최대 3년), 그리고 개인별 사고 이력을 반영한 우량할인·불량할증 등급(1Z~29P)에 따라 보험료는 두 배 이상 벌어질 수 있습니다. 특히 사회초년생이나 첫차 구매자는 기본 가입경력요율이 100.0%로 시작하므로 과거 운전경력 등록 여부가 첫해 비용을 좌우합니다.</p>
-
-          <dl>
-            <dt>1) 보험가입경력요율 제도 (최대 3년 인정)</dt>
-            <dd>본인 명의 자동차보험 가입 기간이 짧을수록 높은 요율이 적용되나, 과거 경력을 인정받으면 1년 미만(100.0%) 대비 3년 이상(71.1%) 수준으로 낮아집니다(보험개발원 참조순보험요율 기준, 실제 회사별 요율은 일부 상이).</dd>
-            <dt>2) 우량할인·불량할증 등급 체계 (1Z~29P)</dt>
-            <dd>최초 본인 명의 가입 시 기본 11Z 등급에서 시작해 무사고를 유지하면 매년 1등급씩 올라(F는 중간단계, 18년 이상 장기 무사고는 보호등급 P) 최대 29P까지 할인 폭이 커집니다. 반대로 사고가 나면 사고점수 1점당 1등급이 내려가고(1등급 할증 시 통상 약 7%대 내외 인상 구조) 이후 3년간 무사고를 유지해야 할인이 재개됩니다.</dd>
-            <dt>3) 사고건수별 특성요율 및 법규위반 경력요율</dt>
-            <dd>등급 할증과 별도로 직전 3년 내 사고 건수 자체가 많으면 사고건수별 특성요율이 추가 인상되며, 음주·무면허·신호·속도위반 등 교통법규 위반 이력도 평가 기간(1~2년) 동안 별도 할증 요율로 반영됩니다.</dd>
-          </dl>
+        <section id="sec-sm5-specs">
+          <h2>2. SM5 세대별 단종 특성과 차량기준가액·모델등급</h2>
+          <p>르노코리아(구 르노삼성자동차) SM5는 1998년 출시 후 2019년형 SM5 클래식·아듀 에디션을 끝으로 2020년 완전히 단종된 중형 세단입니다. 2027년 기준 모든 SM5 차량이 출고 8년~29년 차에 해당하므로, 연식·트림별 차량기준가액 하락과 단종 부품 수급 구조가 자차 보험료와 수리 방식에 직접적인 영향을 미칩니다.</p>
 
           <div class="table-wrap">
             <table>
               <thead>
                 <tr>
-                  <th>인정 경력 구분</th>
-                  <th>참조 가입경력요율 (1년 미만 대비)</th>
-                  <th>주요 인정 대상 및 제출 증빙서류</th>
+                  <th>SM5 세대 구분</th>
+                  <th>출시~단종 연식</th>
+                  <th>대표 엔진·트림</th>
+                  <th>2027년 기준 보험·정비 실무 체크포인트</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <td>가입경력 1년 미만</td>
-                  <td>100.0% (기준)</td>
-                  <td>본인 명의 첫 가입 및 인정 경력 1년 미만</td>
+                  <td><strong>1세대 (KPQ/PQL/NPQ)</strong></td>
+                  <td>1998년 ~ 2005년</td>
+                  <td>SM518, SM520, SM520V, SM525V</td>
+                  <td>2006년 이전 출고 차량은 보험개발원 차량기준가액표상 2006년식 기준 또는 잔존가액 하한 구조 적용, 자차 가입 실익 점검 필수</td>
                 </tr>
                 <tr>
-                  <td>가입경력 1년 이상 ~ 2년 미만</td>
-                  <td>79.7% (-20.3%p)</td>
-                  <td rowspan="3">
-                    ① 가족 자동차보험 종피보험자(계약당 최대 2명, 사후등록 가능)<br />
-                    ② 군 운전병 복무(병적증명서)<br />
-                    ③ 관공서·법인 운전직(경력증명서·원천징수영수증)<br />
-                    ④ 해외 자동차보험 가입(가입증명서·출입국사실증명)<br />
-                    ⑤ 택시 등 공제조합 가입(공제가입경력증명서)<br />
-                    ⑥ 장기렌터카 운전(일·시간제 제외, 임대차계약서·납입증명서)
-                  </td>
+                  <td><strong>2세대 (EX1/DF)</strong></td>
+                  <td>2005년 ~ 2010년</td>
+                  <td>PE, SE, LE, XE (뉴 임프레션 포함)</td>
+                  <td>연식 17~22년 경과로 차량가액이 낮아 가벼운 판금·도장에도 수리비가 차량가액을 초과해 전손 처리될 분기점 주의</td>
                 </tr>
                 <tr>
-                  <td>가입경력 2년 이상 ~ 3년 미만</td>
-                  <td>72.7% (-27.3%p)</td>
+                  <td><strong>3세대 전기·중기 (L43 PH1~2)</strong></td>
+                  <td>2010년 ~ 2014년</td>
+                  <td>뉴 SM5, 뉴 SM5 플래티넘 (2.0 가솔린·LPLi·TCE)</td>
+                  <td>플래티넘 트림부터 국내 중형 세단 최초 사각지대 정보시스템(BSW) 및 TPMS 적용(첨단안전장치 할인 인정 여부는 보험사별 상이)</td>
                 </tr>
                 <tr>
-                  <td>가입경력 3년 이상 (최대)</td>
-                  <td>71.1% (-28.9%p)</td>
+                  <td><strong>3세대 후기 (L43 PH3)</strong></td>
+                  <td>2015년 ~ 2019년<br />(2020년 완전 단종)</td>
+                  <td>SM5 노바, SM5 클래식, 아듀 에디션 (2.0 가솔린·LPLi)</td>
+                  <td>중고 시세·차량가액이 수백만 원대 잔존해 자차 가입 수요가 가장 높은 구간이나, 전방충돌방지·차선이탈경고 기본 미탑재 확인 필요</td>
                 </tr>
               </tbody>
             </table>
           </div>
-          <p>금융감독원이 2026년 11월 개편한 청년 운전자(만 19~34세) 가입 절차에 따라, 비대면 다이렉트 채널과 대면·TM 채널 모두에서 가입 단계부터 과거 운전경력 인정제도와 할인특약을 의무 안내하도록 개선되었습니다. 가입 당시 경력 등록을 놓쳤더라도 보험기간 중이나 만기 이후 소급 신청 시 인정된 기간만큼 차액을 환급받을 수 있으며, 경력 합산 시 겹치는 기간은 중복 인정되지 않습니다.</p>
+
+          <dl>
+            <dt>차량기준가액표 누락 연식의 감가상각 기준 (보험개발원 기준)</dt>
+            <dd>연식이 오래되어 당해연도 1분기 차량기준가액표에 해당 연식이 기재되지 않은 경우, 기준가액표에 기재된 최근 연도 차량기준가액에 매년 15%의 감가상각률을 적용하여 산정하며, 2006년 이전 제작·출고 차량은 같은 종류의 2006년 제작·출고 차량과 동일한 기준을 준용합니다.</dd>
+            <dt>단종 차량 수리 시 부품 수급 및 품질인증부품 적용 기준</dt>
+            <dd>자동차보험 표준약관상 출고 후 5년 초과 차량의 외장 부품 수리 시 조달기간·비용을 고려한 품질인증부품(자동차관리법상 인증 신부품) 사용 기준이 정비되었으나, 소비자가 순정 OEM 부품을 희망할 경우 추가 비용 부담 없이 OEM 부품을 사용할 수 있는 보완 방안(2025년 8월 금융당국 합동 보완)이 운영 중입니다. 다만 단종 연식이 오래된 1~2세대 SM5는 순정 부품 단종 여부 자체를 정비사업소와 사전 확인해야 합니다.</dd>
+          </dl>
         </section>
 
         <section id="sec-discounts">
-          <h2>3. 주요 할인 특약 요건·할인율 범위 및 SM3 주의사항</h2>
-          <p>SM3는 최신 신차와 달리 커넥티드카 통신 모듈이나 첨단 주행보조장치가 기본적으로 빠져 있어, 주행거리(마일리지) 특약과 내비게이션 기반 안전운전점수(UBI) 특약, 운전자 범위·연령 특약을 조합하는 것이 가장 현실적인 절감 전략입니다. 또한 할인 특약은 단순 덧셈이 아니라 순차 곱셈(복리 방식)으로 적용되므로 실질 할인율을 정확히 계산해야 합니다.</p>
+          <h2>3. 2027 SM5 적용 가능 주요 할인 특약 비교표</h2>
+          <p>SM5는 최신 신차에 탑재되는 ADAS(첨단운전자보조시스템) 기반 특약 활용폭은 좁은 반면, 마일리지·모바일 내비게이션 UBI·블랙박스·운전자 범위 축소·가입경력 인정 등 차량 연식 제한이 없거나 느슨한 특약을 통해 보험료를 크게 낮출 수 있습니다.</p>
 
           <div class="table-wrap">
             <table>
               <thead>
                 <tr>
                   <th>할인 특약명</th>
-                  <th>적용 요건 및 증빙 방식</th>
+                  <th>적용 요건 (2026~2027년 공시 기준)</th>
                   <th>통상 할인율 범위</th>
-                  <th>SM3 차주 실무 유의사항</th>
+                  <th>SM5 적용 가능성 및 주의사항</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <td>마일리지(주행거리) 특약</td>
-                  <td>연환산 주행거리 구간 충족(최초·만기 시 번호판+계기판 누적거리 ODO 사진 등록)</td>
-                  <td>구간별 약 10% ~ 45%대 (연 1,000~5,000km 이하 시 고할인)</td>
-                  <td>2022년 이후 자동 가입되더라도 기한(만기 전후 30일 등) 내 ODO 사진 미등록 시 환급액 0원</td>
+                  <td><strong>마일리지(주행거리) 특약</strong></td>
+                  <td>연간 주행거리 약정 이하 주행 (만기 후 정산 환급형 중심)</td>
+                  <td>약 2% ~ 47%<br />(연 1천~1.5만km 구간별 차등)</td>
+                  <td>모든 SM5 적용 가능. 커넥티드 단말 미지원 구형 모델은 가입 시·만기 시 계기판 사진 제출 방식 이용</td>
                 </tr>
                 <tr>
-                  <td>안전운전점수(UBI) 특약</td>
-                  <td>티맵·네이버지도 등 내비게이션 최근 6개월 500km 이상 주행 및 기준점수(70~81점 이상) 충족</td>
-                  <td>점수·연령·운전자범위별 약 3% ~ 27%대</td>
-                  <td>마일리지와 중복 가능하나 타 UBI 특약과는 택1, 기명피보험자 점수만 인정되는 상품 다수</td>
+                  <td><strong>모바일 내비 UBI 안전운전</strong></td>
+                  <td>TMAP·카카오내비·네이버지도 최근 6개월 500km 이상 &amp; 기준점수(70~81점) 이상</td>
+                  <td>약 0.2% ~ 27.0%<br />(점수·연령·운전자 범위별 차등)</td>
+                  <td>SM5 연식과 무관하게 스마트폰 내비 연동으로 즉시 할인 가능 (단, 커넥티드카 전용 UBI는 구형 SM5 미지원)</td>
                 </tr>
                 <tr>
-                  <td>블랙박스 장착 특약</td>
-                  <td>차량 내 상시 고정 블랙박스 장착 사진(차량번호 포함 전후면·내부) 등록</td>
-                  <td>연식별 약 2% ~ 6.5%대</td>
-                  <td>출고 연식이 오래된 SM3는 일부 보험사에서 할인율이 축소되거나 제외될 수 있음</td>
+                  <td><strong>첨단안전장치 할인</strong></td>
+                  <td>전방충돌방지보조(AEB), 차선이탈경고장치(LDWS/LKAS) 순정 장착</td>
+                  <td>약 0.1% ~ 24.1%<br />(장치 개수·연식별 차등)</td>
+                  <td>SM5 대부분 미적용. 뉴 SM5 플래티넘 이후 순정 BSW(사각지대 경보) 인정 여부는 보험사별 약관 개별 확인 필요</td>
                 </tr>
                 <tr>
-                  <td>첨단안전장치 할인 특약</td>
-                  <td>전방충돌방지(AEBS·FCWS) 또는 차선이탈경고(LDWS·LKAS) 장착 시 적용</td>
-                  <td>장치 수별 약 1% ~ 10%대 이상</td>
-                  <td>SM3 전 세대 순정 AEBS·LDWS 미탑재(TPMS·ESC만 기본화). 보험사별 인정 장치 목록 사전 확인 필수</td>
+                  <td><strong>블랙박스 장착 할인</strong></td>
+                  <td>차량 내 영상기록장치 고정 장착 및 사진 증빙 제출</td>
+                  <td>약 2.0% ~ 6.5%</td>
+                  <td>SM5 전 연식 적용 가능 (보험사별 차량 연식 경과에 따라 할인율 축소·제외 기준 상이하므로 사전 확인)</td>
                 </tr>
                 <tr>
-                  <td>자녀(출산·태아) 할인 특약</td>
-                  <td>기명피보험자 또는 배우자의 태아 및 일정 연령 이하(만 6~18세 등 회사별 상이) 자녀 확인</td>
-                  <td>자녀 수·연령별 약 2% ~ 17%대</td>
-                  <td>1인 한정 또는 부부 한정일 때 할인율이 높으며, 가족·누구나 한정 시 할인 축소 또는 제외</td>
+                  <td><strong>자녀 할인 특약</strong></td>
+                  <td>태아 또는 만 6~11세 이하 자녀 보유 (다자녀 추가 할인 운영사 존재)</td>
+                  <td>약 1.6% ~ 20.1%</td>
+                  <td>운전자 범위를 기명 1인 또는 부부 한정으로 설정해야 최대 할인율이 적용되는 경우가 많음</td>
+                </tr>
+                <tr>
+                  <td><strong>운전자 범위·연령 한정</strong></td>
+                  <td>1인·부부 한정, 만 26세·30세·35세 이상 등 범위 축소</td>
+                  <td>누구나 운전 대비 대폭 인하</td>
+                  <td>실제 운전하지 않는 가족을 범위에서 제외하고, 불규칙 운행 시 임시운전자 특약(단기)으로 대체하는 것이 유리</td>
+                </tr>
+                <tr>
+                  <td><strong>대중교통·걸음수·5부제</strong></td>
+                  <td>직전 2~3개월 대중교통 50회 이상 / 일평균 5천보 이상 / 승용차 5부제 등</td>
+                  <td>약 2% ~ 8%</td>
+                  <td>출퇴근 외 주말 위주로 SM5를 운행하는 경우 마일리지 특약과 중복 적용 가능(보험사별 중복 규정 확인)</td>
                 </tr>
               </tbody>
             </table>
           </div>
-
-          <p>예컨대 마일리지 특약 25%, 안전운전 특약 10%, 블랙박스 특약 3%를 동시에 적용받더라도 총 할인율은 단순 합산인 38.0%가 아니라 <code>1 - (0.75 × 0.90 × 0.97) = 34.46%</code>(약 34.5%)로 계산됩니다. 아울러 긴급출동서비스 특약 등 일부 정액 담보는 특약 할인율 산정 모수에서 제외되므로 최종 결제 금액 기준으로 비교해야 합니다.</p>
         </section>
 
-        <section id="sec-practical-rules">
-          <h2>4. 실무 분쟁·예외 기준 (명의·자기부담금·중도변경·수입차)</h2>
-          <p>실제 SM3를 보유·운행하면서 비용 손실이나 보상 분쟁이 가장 많이 발생하는 지점은 공동명의 경력 인정 착각, 자차 자기부담금과 할증기준금액 판단 오류, 그리고 운전자 범위 중도 변경 시점의 보장 공백입니다. 가입 화면의 숫자만 보지 말고 아래 4가지 실무 기준을 반드시 구분해 적용해야 합니다.</p>
+        <section id="sec-disputes">
+          <h2>4. 실무 분쟁·예외 기준 및 2026~2027 약관 개편</h2>
+          <p>자동차보험 가입·갱신 실무에서 가장 많은 민원과 금전적 손실이 발생하는 지점은 공동명의 경력 인정 누락, 자차 자기부담금 및 물적사고 할증기준 착오, 대물배상 고가차 대차 기준 오해, 그리고 중도 변경 효력 시점입니다. 여기에 2026년 하반기~2027년 시행되는 표준약관 개편 사항까지 함께 숙지해야 합니다.</p>
 
-          <h3>4-1. 단독명의 vs 공동명의(지분 99:1) 및 경력 인정 기준</h3>
-          <p>공동명의 차량은 공동명의자 중 지분이 적더라도(예: 1%) 보험가입 경력이 많고 사고 이력이 양호한 사람을 기명피보험자로 설정해 보험료를 낮출 수 있으나, 취득세·증여세와 처분 시 동의 절차를 함께 따져야 합니다. 운전경력이 짧은 공동명의자(지분 1% 보유자 등)는 해당 계약의 운전자 범위에 포함되고 가입경력 인정대상자(종피보험자)로 등록되어야 향후 단독명의 전환 시 최대 3년의 경력을 인정받을 수 있습니다. 단순히 차량등록증에 공동명의로 이름만 올렸다고 해서 자동으로 보험가입경력이 쌓이지 않는다는 점을 주의해야 합니다.</p>
+          <h3>공동명의 등록 시 보험료 및 운전경력 인정 기준</h3>
+          <p>공동명의(예: 부모 99%·자녀 1%)로 차량을 등록하면 지분이 많은 무사고 우량등급 부모 명의로 보험을 가입해 초기 보험료를 낮출 수 있지만, 자녀의 운전경력은 자동 누적되지 않으므로 반드시 자녀를 운전자 범위에 포함하고 가입경력 인정대상자로 별도 등록해야 합니다.</p>
+          <ul>
+            <li><strong>가입경력 인정 한도:</strong> 기명피보험자 외 계약당 최대 2명까지 종피보험자(가입경력 인정대상자)로 등록할 수 있으며, 과거 가입 이력이 누락되었더라도 보험기간 중 또는 종료 후 3년 이내 사후 신청을 통해 과납 보험료 환급이 가능합니다.</li>
+            <li><strong>공동명의 세무·행정 리스크:</strong> 지분 1%라도 이전할 때 승용차 기준 취득세(7%)가 부과되며, 추후 자녀 단독명의로 나머지 지분(99%)을 이전할 때 취득세가 재발생하고 차량 처분 시 공동명의자 전원의 동의·서류가 필요합니다.</li>
+          </ul>
 
-          <h3>4-2. 자차 자기부담금(20%, 20만~50만원) 손익분기점과 환입제도</h3>
-          <p>자기차량손해 담보의 자기부담금을 20%(최저 20만원~최고 50만원)로 선택하면 수리비 100만원까지는 무조건 최저한도인 20만원을 본인이 부담하고, 수리비 250만원 초과 시에는 최고한도인 50만원까지만 부담합니다. 단, 전손(차량 전부 손실) 처리 시에는 자기부담금이 공제되지 않으며, 쌍방과실 사고에서 상대방 과실 비율만큼은 구상권 청구 후 자기부담금 일부를 돌려받을 수 있습니다.</p>
-          <p>물적사고 할증기준금액(50만·100만·150만·200만원 중 선택)은 대물배상과 자차 보험금 지급액 합산이 기준금액을 넘으면 사고점수 1점(1등급 할증), 이하이면 0.5점(등급 강등 없으나 3년간 무사고 할인 유예)을 부과하는 기준선입니다. 만약 총 지급액이 200만원을 약간 넘겨 1등급 할증 위기에 놓였다면, 기준금액 초과분만 보험사에 반납하는 <strong>부분환입</strong>을 통해 0.5점으로 낮추거나, 소액 지급금 전액을 돌려주는 <strong>완전환입</strong>으로 무사고 상태를 회복하는 편이 3년 누적 보험료 기준으로 유리한 경우가 많습니다.</p>
+          <h3>자차 자기부담금(20%, 최저 20만~최고 50만 원)과 물적할증 분기점</h3>
+          <p>자기차량손해 담보의 자기부담금을 20%(최저 20만 원~최고 50만 원)로 설정하고 물적사고 할증기준금액을 200만 원으로 선택했다면, 등급 할증(1점)을 가르는 실질 총 수리비 분기점은 200만 원이 아닌 <strong>250만 원</strong>(자기부담금 50만 원 차감 후 보험사 지급액 200만 원)입니다.</p>
+          <ul>
+            <li><strong>소액 수리 시 손익분기점:</strong> 수리비가 80만 원이라면 20%(16만 원)가 아닌 최저 한도 20만 원을 본인이 부담해 보험사는 60만 원만 지급합니다. 이때 물적할증기준(200만 원) 이하라 등급은 0.5점(유지)이 되지만, 직전 3년 사고건수별 특성요율(건수 할증)과 무사고 할인 미적용이 3년간 누적되므로 60만 원 보험금 수령이 향후 3년 보험료 인상분보다 크지 않다면 자비 처리(또는 보험금 환입)를 검토해야 합니다.</li>
+            <li><strong>단종 SM5 전손 분기점:</strong> 자동차보험 표준약관상 수리비가 사고 직전 차량가액을 초과하면(수리 가능 시 수리비+열처리 도장료 한도 120%, 내용연수 경과 차량 등 130%) 전손 처리됩니다. 차량기준가액이 250만 원 수준인 구형 SM5는 수리비 300만 원 사고 시 최고 자기부담금 50만 원 적용 여부와 별개로 차량가액 한도 내에서 전손·폐차 정산이 이루어질 수 있습니다.</li>
+          </ul>
 
-          <h3>4-3. 단종 차량 SM3의 자차 유지 여부와 고가 수입차 충돌 분기점</h3>
-          <p>초기형 SM3처럼 차량기준가액이 200만원 안팎으로 떨어진 차량은 자차 보험료와 최소 자기부담금(20만원), 3년 할증 위험을 감안해 자차 담보를 빼는 선택도 가능하지만, 상대방과 과실이 엇갈리는 사고나 침수·화재·도난에 대비하려면 차량가액과 자차 단독 보험료를 대조해 결정해야 합니다. 반대로 SM3의 시세가 낮다고 해서 대물배상 한도까지 낮추면 안 됩니다. 도로 위 고가 수입차나 전기차와 추돌하면 차량 수리비뿐 아니라 고액의 대차료(렌트비)까지 대물배상에서 나가며, 가입 한도를 초과한 금액은 전액 차주 본인 책임이 됩니다.</p>
+          <h3>고가 수입차 대차 기준과 중도 변경 효력 시점</h3>
+          <p>대물배상 사고 시 상대방 고가 수입차의 수리 기간 대차료(렌트비)는 자동차보험 표준약관 별표 2에 따라 '동급 차량 최저요금 렌트 기준(최대 25일, 정비작업 160시간 초과 시 30일 한도)'으로 지급되며, 배기량·연식 유사 차량이 기준이 됩니다. 다만 대차료와 수리비(가액의 120~130% 한도), 출고 5년 이하 차량의 시세하락손해가 합산되어 1사고당 대물 한도에서 차감되므로 고가차 사고 대비가 필수적입니다.</p>
+          <p>한편 보험 기간 도중에 운전자 범위나 연령 한정을 완화·변경할 때는 <strong>변경 배서 완료 및 추가 보험료 납부 이후 지정 시점(보통 변경일 0시 또는 접수 즉시·익일 0시, 보험사별 배서 기준 상이)</strong>부터 보장이 개시되므로, 가족·지인이 운전대를 잡기 최소 하루 전에 변경을 완료해야 무보험 면책 사고를 막을 수 있습니다.</p>
 
-          <h3>4-4. 운전자 범위 중도 변경 및 단기특약 효력 발생 시점</h3>
-          <p>기존 계약의 운전자 범위 확대(예: 기명 1인 한정에서 가족 한정으로 변경)나 일반 단기운전자확대특약은 신청 및 차액 납입을 완료한 날의 <strong>당일 24시(다음 날 0시)</strong>부터 효력이 시작됩니다. 따라서 당일 오후에 급히 타인이 운전해야 할 때 일반 특약만 가입하고 운전대를 맡기면 무보험 사고로 처리되어 대인Ⅰ 일부를 제외한 대물·자차 보상을 받지 못합니다. 당일 즉시 운전이 필요하다면 가입 보험사의 실시간 임시운전자특약 지원 여부를 확인하거나, 실제 운전자가 본인 명의로 즉시 개시되는 원데이자동차보험을 가입해야 합니다.</p>
+          <h3>2026년 9월~2027년 적용 자동차보험 표준약관 주요 개편</h3>
+          <ul>
+            <li><strong>경상환자 8주룰 및 향후치료비 개편(2026년 9월 10일 시행):</strong> 상해등급 12~14급 경상환자(단순 염좌·타박상 등)가 8주를 초과해 치료받으려면 자동차손해배상진흥원의 치료 필요성 심사를 거쳐야 하며, 10월 25일 이후 책임개시 계약부터 경상환자에 대한 관행적 향후치료비 지급이 제한되어 실제 치료비 중심 보상으로 전환되었습니다(중상환자·임산부·7세 이하 영유아 예외).</li>
+            <li><strong>맞춤형 약관 및 용어 명확화(2027년 1~3분기 순차 적용):</strong> 금융감독원 보험약관 개선방안에 따라 2027년 1분기 보험 용어사전 제작 및 전자파일·책자 선택권 확대, 2분기 표준약관 용어 순화 및 중요 조항 색상 구분, 3분기 가입 특약만 담은 맞춤형 약관 교부가 순차 도입됩니다.</li>
+          </ul>
         </section>
 
         <section id="sec-simulations">
-          <h2>5. 조건 변경 전·후 실전 시뮬레이션 3건</h2>
-          <p>특정 연식·트림 및 보험사별 원 단위 확정 견적은 개인 조건에 따라 실시간 변동되므로, 아래 3건의 시뮬레이션은 보험개발원 참조순보험요율과 금융감독원 공식 제도 사례 비율을 적용한 <strong>기준 보험료 지수(100.0) 상대 비교 모델</strong>로 구성했습니다.</p>
+          <h2>5. 조건 변경 전/후 초세분화 실전 시뮬레이션 3건</h2>
+          <p>실제 원 단위 보험료는 개인의 나이, 거주지역, 보험사별 손해율, 최신 차량모델등급에 따라 달라지므로, 아래 3건의 시뮬레이션은 확인된 공식 요율 체계(보험개발원 참조순보험요율·금융감독원 안내 기준·자동차보험 표준약관)를 바탕으로 <strong>기준 보험료 지수(100.0) 대비 상대 증감 및 보상 한도 변화</strong>로 구성했습니다.</p>
 
-          <article class="sim-card">
-            <h3>시뮬레이션 1. 첫차 기준 — 가입경력 인정제도 등록 전·후 변화</h3>
-            <p>만 27세 사회초년생이 2017년형 SM3 네오 가솔린(개인용, 1인 한정)을 첫차로 구입해 본인 명의 자동차보험에 최초 가입할 때, 과거 운전경력 인정 유무에 따라 초기 보험료 부담 지수가 100.0에서 최소 53.9 수준까지 내려갑니다.</p>
-            <ul>
-              <li><strong>전제 조건:</strong> 만 27세, 2017년형 SM3 네오(1.6 가솔린), 1인 한정 특약, 차량모델등급 <span class="verify-tag">[직접 확인 필요: 보험개발원 차량모델등급 조회]</span></li>
-            </ul>
+          <div class="sim-card">
+            <h3>시뮬레이션 1. 첫차 기준: 부모님 차량 종피보험자 경력 인정 등록 전 vs 후</h3>
+            <p><strong>① 전제 조건:</strong> 만 28세 직장인(생애 첫 본인 명의 차량 취득), 대상 차량 2018년식 SM5 노바 클래식 2.0 가솔린(차량모델등급은 <span class="check-placeholder">[직접 확인 필요: 보험개발원 차량모델등급 조회]</span>), 운전자 범위 본인 1인 한정·만 26세 이상 한정, 물적할증 200만 원 조건. 어머니 명의 자동차보험에 3년간 종피보험자(가입경력 인정대상자)로 등록되어 해당 계약 전체 피보험자가 3년 무사고를 유지한 경우와 미등록(최초 가입) 경우를 비교합니다.</p>
             <div class="table-wrap">
               <table>
                 <thead>
                   <tr>
                     <th>비교 항목</th>
-                    <th>변경 전 (경력 미인정)</th>
-                    <th>변경 후 A (군 운전병 1.5년 + 장기렌터카 1.5년)</th>
-                    <th>변경 후 B (부모님 차 종피보험자 3년 무사고)</th>
+                    <th>변경 전 (경력 미등록·최초 가입)</th>
+                    <th>변경 후 A (가입경력 3년만 인정*)</th>
+                    <th>변경 후 B (가입경력 3년 + 무사고 3년 인정)</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
-                    <td>인정 가입경력</td>
-                    <td>1년 미만</td>
-                    <td>총 3년 인정 (합산, 중복 제외)</td>
-                    <td>3년 가입경력 + 3년 무사고 경력 동시 인정</td>
+                    <td><strong>보험가입경력요율</strong></td>
+                    <td>1년 미만 (100.0%)</td>
+                    <td>3년 이상 (71.1%)</td>
+                    <td>3년 이상 (71.1%)</td>
                   </tr>
                   <tr>
-                    <td>적용 가입경력요율</td>
-                    <td>100.0%</td>
-                    <td>71.1%</td>
-                    <td>71.1% + 무사고 할인등급 추가 반영</td>
+                    <td><strong>할인·할증 등급</strong></td>
+                    <td>기본 11Z 등급</td>
+                    <td>기본 11Z 등급 (사고이력 존재 시)</td>
+                    <td>무사고 3년 반영 (약 3등급 상향 효과)</td>
                   </tr>
                   <tr>
-                    <td>할인·할증 등급</td>
-                    <td>11Z (최초 등급)</td>
-                    <td>11Z (경력만 반영)</td>
-                    <td>무사고 등급 상향 반영 (계약 전원 3년 무사고 조건)</td>
-                  </tr>
-                  <tr>
-                    <td>상대 보험료 지수 (기준=100)</td>
-                    <td><strong>100.0</strong></td>
-                    <td><strong>약 71.1 (-28.9%)</strong></td>
-                    <td><strong>약 53.9 (-46.1% 수준, 금감원 사례 구조)</strong></td>
+                    <td><strong>상대 보험료 지수</strong><br />(변경 전=100.0 기준)</td>
+                    <td><strong>100.0</strong><br />(원 단위: <span class="check-placeholder">[직접 확인 필요]</span>)</td>
+                    <td><strong>약 71.1</strong><br />(약 28.9% 절감 구조)</td>
+                    <td><strong>약 53.9</strong><br />(금융감독원 안내 사례 기준 약 46.1% 절감)</td>
                   </tr>
                 </tbody>
               </table>
             </div>
-            <p><strong>결과 요약:</strong> 병적증명서·임대차계약서 등 증빙을 제출해 3년 경력만 인정받아도 약 28.9%가 절감되며, 부모님 차량에 종피보험자로 등록해 무사고 경력까지 함께 인정받으면 첫해 보험료를 거의 절반 가까이 낮출 수 있습니다.</p>
-          </article>
+            <p><small>*군 운전병 복무 1년 6개월 + 장기렌터카 1년 6개월 합산 등 사고이력과 무관한 순수 운전경력 3년 인정 시에도 변경 후 A와 동일한 가입경력요율 인하(약 28.9% 절감)가 적용됩니다.</small></p>
+          </div>
 
-          <article class="sim-card">
-            <h3>시뮬레이션 2. 대물배상 2억원 vs 10억원 설정 및 고가 수입차 추돌 비교</h3>
-            <p>만 38세 SM3 네오 차주(부부 한정, 무사고 16Z 등급)가 대물배상 한도를 2억원에서 10억원으로 상향할 때 추가되는 보험료는 전체 지수 기준 약 1~2%p 수준에 불과하지만, 고가 수입차·다중 추돌 시 운전자 개인 파산 위험을 완전히 차단합니다.</p>
-            <ul>
-              <li><strong>전제 조건:</strong> 만 38세, 2018년형 SM3 네오, 부부 한정, 무사고 16Z 등급, 대인Ⅰ·Ⅱ(무한)·자손·자차 동일, 가상 사고(고가 수입차 포함 다중 추돌 총 대물 손해액 3억 2,000만원 발생)</li>
-            </ul>
+          <div class="sim-card">
+            <h3>시뮬레이션 2. 대물배상 2억 원 vs 10억 원 설정 비용 구조 및 다중 추돌 비교</h3>
+            <p><strong>① 전제 조건:</strong> 만 38세 SM5 2.0 가솔린 운전자(1인 한정, 경력 3년 이상, 우량등급), 대물배상 의무가입 한도(2,000만 원, 자동차손해배상 보장법 시행령 제3조 제3항)를 초과해 임의담보 한도를 2억 원과 10억 원으로 각각 설정했을 때의 보험료 구조와 대형 사고 시 배상 결과를 비교합니다. (가정 사고: 빗길 미끄러짐으로 고가 수입 전기차 및 후속 국산차·도로 가드레일 연쇄 3중 추돌, 총 확정 물적 손해액 2억 3,000만 원 발생)</p>
             <div class="table-wrap">
               <table>
                 <thead>
                   <tr>
                     <th>비교 항목</th>
-                    <th>변경 전 (대물배상 2억원)</th>
-                    <th>변경 후 (대물배상 10억원)</th>
+                    <th>변경 전 (대물배상 2억 원 설정)</th>
+                    <th>변경 후 (대물배상 10억 원 설정)</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
-                    <td>법정 의무 대비 초과 보장</td>
-                    <td>1사고당 2억원 한도 (의무 2천만원의 10배)</td>
-                    <td>1사고당 10억원 한도 (의무 2천만원의 50배)</td>
+                    <td><strong>1사고당 배상 한도</strong></td>
+                    <td>2억 원 (상대방 차량 수에 관계없이 1사고 합산 한도)</td>
+                    <td>10억 원 (대물배상 보장 한도 5배 확대)</td>
                   </tr>
                   <tr>
-                    <td>상대 보험료 지수 (기준=100)</td>
-                    <td><strong>100.0</strong></td>
-                    <td><strong>약 101.0 ~ 102.0 (연 수천원~1~2만원대 소폭 증가)</strong></td>
+                    <td><strong>보험료 부담 구조</strong></td>
+                    <td>기준 보험료 지수 <strong>100.0</strong></td>
+                    <td>기준 보험료 대비 <strong>극소폭 상승</strong> (한도 5배 확대 대비 요율 증가폭은 극히 제한적)</td>
                   </tr>
                   <tr>
-                    <td>3억 2,000만원 사고 시 보험 보상액</td>
-                    <td>2억원 한도 지급</td>
-                    <td>3억 2,000만원 전액 지급</td>
-                  </tr>
-                  <tr>
-                    <td>운전자 본인 초과 배상 부담액</td>
-                    <td><strong>1억 2,000만원 본인 자비 배상</strong></td>
-                    <td><strong>0원 (전액 보험 처리)</strong></td>
+                    <td><strong>총 손해액 2억 3,000만 원 발생 시</strong><br />(수리비+동급 대차료+시설물 합산)</td>
+                    <td>보험사 지급 2억 원 한도 종료 → <strong>초과분 3,000만 원 운전자 본인 현금 배상</strong></td>
+                    <td>보험사 전액 보상 → <strong>운전자 본인 추가 배상액 0원</strong></td>
                   </tr>
                 </tbody>
               </table>
             </div>
-            <p><strong>결과 요약:</strong> 대물배상 한도는 상대방 차량 1대당이 아니라 1사고당 합산 한도이므로, 다중 추돌이나 고가 수입차 수리·렌트비가 겹치면 2억원은 금세 초과됩니다. 연 1~2% 수준의 추가 비용으로 10억원 한도를 선택하는 것이 압도적으로 유리합니다.</p>
-          </article>
+          </div>
 
-          <article class="sim-card">
-            <h3>시뮬레이션 3. 복리 할인 특약 조합 + 자차 자기부담금·물적할증 200만원 분기점</h3>
-            <p>연간 4,500km를 주행하는 SM3 네오 차주가 마일리지·티맵 안전운전·블랙박스 특약을 중복 적용하면 단순 합산(38.0%)이 아닌 복리 곱셈으로 약 34.5%가 할인되며, 사고 발생 시에는 수리비 규모에 따라 최저 자기부담금(20만원)과 물적할증(200만원) 분기점을 구분해 대응해야 합니다.</p>
-            <ul>
-              <li><strong>전제 조건:</strong> 2017년형 SM3 네오(순정 AEBS·LDWS 미탑재), 만 35세 이상 1인 한정, 연 주행 4,500km(마일리지 25% 가정), 티맵 85점(UBI 10% 가정), 블랙박스(3% 가정), 자차 자기부담금 20%(20만~50만원), 물적사고 할증기준금액 200만원 설정</li>
-            </ul>
+          <div class="sim-card">
+            <h3>시뮬레이션 3. 특약 적용 전/후 체감 할인 및 자차 자기부담금·물적할증 분기점</h3>
+            <p><strong>① 전제 조건:</strong> 2018년식 SM5 노바 클래식 2.0 가솔린 운전자(만 35세, 부부 한정, 차량기준가액 <span class="check-placeholder">[직접 확인 필요: 보험개발원 차량기준가액표]</span>), 연간 주행거리 5,000km 이하, 블랙박스 장착, 모바일 내비게이션(TMAP·카카오내비·네이버지도 중 택1) 최근 6개월 500km 이상·안전운전 점수 기준 충족, 자차 자기부담금 20%(최저 20만 원~최고 50만 원) 및 물적사고 할증기준금액 200만 원 가입.</p>
             <div class="table-wrap">
               <table>
                 <thead>
                   <tr>
-                    <th>적용 단계 / 사고 시나리오</th>
-                    <th>변경 전 / 보험 미적용</th>
-                    <th>변경 후 / 실제 적용 계산 결과</th>
-                    <th>실무 핵심 판정</th>
+                    <th>특약 조합 단계</th>
+                    <th>적용 특약 구성</th>
+                    <th>보험사 공시 통상 할인율 범위</th>
+                    <th>적용 방식 및 SM5 체감 효과</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
-                    <td>특약 3종 중복 할인 지수 (정액 특약 제외 모수=100)</td>
-                    <td>100.0 (특약 미적용)</td>
-                    <td><code>100 × 0.75 × 0.90 × 0.97</code> = <strong>약 65.5 (-34.5%)</strong></td>
-                    <td>단순 합산 38% 착시 주의, 순정 AEBS 미탑재로 일반 첨단장치 특약 제외</td>
+                    <td><strong>적용 전 (기본)</strong></td>
+                    <td>연령·부부 한정만 적용 (추가 특약 없음)</td>
+                    <td>기준 0% (지수 100.0)</td>
+                    <td>단종 차량 기본 요율만 반영된 상태</td>
                   </tr>
                   <tr>
-                    <td>사고 Case A: 단독 접촉 (자차 수리비 80만원)</td>
-                    <td>자비 수리 시 80만원 부담 (무사고 유지)</td>
-                    <td>자기부담금 <strong>20만원</strong>(최저한도 적용) + 보험금 60만원 지급</td>
-                    <td>200만원 이하 <strong>0.5점</strong>(등급 유지, 3년 할인 유예). 자비 수리 실익 비교 필요</td>
+                    <td><strong>선할인 특약 반영</strong></td>
+                    <td>블랙박스(약 2~6.5%) + 모바일 내비 UBI(약 5~25%대)</td>
+                    <td>사전 결제 시 즉시 차감 (곱연산 적용)</td>
+                    <td>SM5는 전방충돌·차선이탈 등 첨단안전장치 특약 미적용이나 모바일 UBI로 대체 할인 확보</td>
                   </tr>
                   <tr>
-                    <td>사고 Case B: 복합 사고 (자차 150만원 + 대물 130만원)</td>
-                    <td>자차·대물 총 손해 280만원</td>
-                    <td>자기부담금 <strong>30만원</strong>(150만×20%) + 총 보험금 250만원 지급</td>
-                    <td>200만원 초과 <strong>1점(1등급 할증)</strong>. 초과분 50만원 부분환입 시 0.5점 방어 가능</td>
-                  </tr>
-                  <tr>
-                    <td>사고 Case C: 대형 파손 (자차 수리비 320만원)</td>
-                    <td>차량가액 500만원 이상 가정</td>
-                    <td>자기부담금 <strong>50만원</strong>(320만×20%=64만→최고한도 적용) + 보험금 270만원</td>
-                    <td>수리비 250만원 초과 시 본인 부담 50만원 상한 고정 (1등급 할증 동반)</td>
+                    <td><strong>만기 후환급 반영</strong></td>
+                    <td>위 선할인 + 마일리지 연 5,000km 이하(약 20~35%대)</td>
+                    <td>선할인 후 잔여 보험료에서 추가 환급</td>
+                    <td>단순 합산이 아닌 단계별 곱연산으로 실제 체감 총 보험료 부담 대폭 완화 (정확 금액: <span class="check-placeholder">[직접 확인 필요]</span>)</td>
                   </tr>
                 </tbody>
               </table>
             </div>
-            <p><strong>결과 요약:</strong> 마일리지와 UBI 특약은 중복되지만 곱셈 방식으로 깎이며, 만기 주행거리 사진을 제때 등록하지 않으면 마일리지 환급분은 사라집니다. 또한 수리비 80만원 수준의 소액 사고는 최저 자기부담금 20만원과 3년 무사고 할인 유예를 감안해 자비 처리 여부를 따져야 하며, 총 지급액 250만원처럼 200만원을 소폭 넘긴 경우 부분환입 전략이 유효합니다.</p>
-          </article>
+            <p><strong>② 자차 자기부담금(20%, 20만~50만 원) 및 물적사고 할증기준(200만 원) 수리비 구간별 분기점 비교:</strong></p>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>자차 단독 사고 수리비</th>
+                    <th>본인 자기부담금 (20%, 20만~50만)</th>
+                    <th>보험사 지급 보험금</th>
+                    <th>등급 점수 및 갱신 할증 판정</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>80만 원</strong> (경미 접촉)</td>
+                    <td><strong>20만 원</strong> (20%=16만 원이나 최저한도 적용)</td>
+                    <td>60만 원</td>
+                    <td>사고점수 0.5점(등급 유지) / <strong>단, 무사고 할인 중단 + 건수 할증 3년 반영</strong> (자비 수리와 3년 총액 비교 권장)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>240만 원</strong> (중형 파손)</td>
+                    <td><strong>48만 원</strong> (240만 원 × 20%)</td>
+                    <td>192만 원 (200만 원 이하)</td>
+                    <td>사고점수 0.5점(등급 유지) / 250만 원(부담금 50만+지급 200만) 이하이므로 1점 할증 회피 (건수 할증은 별도)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>300만 원</strong> (대형 파손)</td>
+                    <td><strong>50만 원</strong> (20%=60만 원이나 최고상한 적용)</td>
+                    <td>250만 원 (200만 원 초과)</td>
+                    <td>사고점수 <strong>1점(1등급 하락) + 건수 할증</strong> 동시 적용 (단, SM5 차량가액이 300만 원 미만일 시 전손 분기점 검토)</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
         </section>
 
         <section id="sec-faq">
           <h2>6. 자주 묻는 질문 (FAQ)</h2>
 
           <div class="faq-item">
-            <h3>SM3 보험료는 연식과 트림에 따라 왜 차이가 나나요?</h3>
-            <p>자동차보험의 자기차량손해 담보는 실제 중고차 매매가가 아니라 보험개발원이 분기마다 산정하는 차량기준가액과 1~26등급 차량모델등급을 기준으로 산출되기 때문입니다. 단종 연식이 오래된 1세대 SM3는 차량가액이 낮아 자차 비중이 줄어드는 반면, 2세대 SM3 네오나 전기차 SM3 Z.E.는 부품 수급 구조와 손해율 통계 차이에 따라 모델등급 요율이 달라집니다.</p>
+            <h3>SM5는 단종된 차량인데 2027년에도 자차(자기차량손해) 보험에 꼭 가입해야 하나요?</h3>
+            <p>2027년 기준 SM5는 최종 단종(2019년형 아듀·클래식) 이후 최소 8년 이상 경과해 보험개발원 차량기준가액이 낮아졌으므로, 예상 자차 보험료와 차량가액 대비 전손·자기부담금(최저 20만 원) 실익을 비교해 결정해야 합니다. 다만 차량가액이 수백만 원대로 유지되는 3세대 후기형(노바·클래식)이나 단독사고 위험이 큰 초보 운전자는 자차 가입이 유리할 수 있고, 가액이 매우 낮은 1~2세대 차량은 자차 제외가 비용 효율적일 수 있습니다.</p>
           </div>
 
           <div class="faq-item">
-            <h3>첫차로 중고 SM3를 살 때 부모님 차 운전경력으로 얼마나 할인받을 수 있나요?</h3>
-            <p>부모님 명의 자동차보험의 운전자 범위에 포함되어 가입경력 인정대상자(종피보험자)로 등록된 기간이 3년 이상이고 피보험자 전원 무사고 요건을 충족하면, 보험가입경력요율 인하와 무사고 등급 반영을 합쳐 초기 견적 대비 약 40% 중반대(금융감독원 안내 사례 기준 약 46% 수준)까지 보험료를 낮출 수 있습니다. 군 운전병이나 장기렌터카 경력만 3년 인정받더라도 가입경력요율 100.0%에서 71.1%로 낮아져 약 28.9% 절감 효과가 발생합니다.</p>
+            <h3>SM5 보험료를 가장 크게 줄이는 첫차 운전경력 인정 조건은 무엇인가요?</h3>
+            <p>본인 명의 가입 이력이 없는 첫차 운전자는 부모님·배우자 명의 자동차보험에 종피보험자(가입경력 인정대상자)로 등록된 경력이나 군 운전병 복무, 장기렌터카 이용 경력을 최대 3년까지 합산 인정받는 것이 가장 효과적입니다. 보험개발원 참조순보험요율상 가입경력 3년 이상은 1년 미만 대비 경력요율만 28.9% 낮아지며, 직전 3년 무사고 경력까지 동시 인정되면 금융감독원 안내 사례 기준 총 46% 안팎의 절감 효과가 나타납니다.</p>
           </div>
 
           <div class="faq-item">
-            <h3>SM3 네오는 첨단안전장치 할인특약을 적용받을 수 있나요?</h3>
-            <p>2015년형 이후 SM3 네오에는 차체자세제어장치(ESC)와 타이어공기압자동감지장치(TPMS)가 기본 탑재되고 2017년형부터 사각지대 경보(BSW)가 추가됐으나, 대부분 손해보험사의 핵심 첨단안전장치 할인특약 기준인 순정 전방충돌방지장치(AEBS·FCWS)와 차선이탈경고장치(LDWS·LKAS)는 출고 사양에 포함되어 있지 않습니다. 따라서 가입 전 해당 보험사가 TPMS·ESC 단독 장착을 할인 대상으로 인정하는지 약관을 먼저 확인해야 합니다.</p>
+            <h3>공동명의로 SM5를 등록하면 보험료가 무조건 싸지고 운전경력도 자동으로 쌓이나요?</h3>
+            <p>공동명의로 등록하더라도 지분을 보유한 것만으로 운전경력이 자동 누적되지는 않으며, 보험료가 저렴한 명의자를 기명피보험자로 지정하되 실제 운전하는 가족을 운전자 범위에 포함하고 별도로 가입경력 인정대상자(계약당 최대 2명)로 등록해야 경력이 인정됩니다. 또한 공동명의 변경 시 지분 이전 비율에 따른 취득세(승용차 7% 기준)와 추후 단독명의 전환 시 추가 이전 비용이 발생하므로 세금과 보험 절감액을 함께 따져야 합니다.</p>
           </div>
 
           <div class="faq-item">
-            <h3>오래된 SM3도 자기차량손해(자차) 담보를 꼭 넣어야 하나요?</h3>
-            <p>보험개발원 차량기준가액이 200만원 이하로 내려간 구형 SM3는 사고 시 자차 자기부담금(최저 20만원)과 향후 3년간 무사고 할인 유예·할증 손실이 수리비 실익을 역전할 수 있어 자차 제외를 검토하기도 합니다. 다만 차량가액이 300만~500만원 이상이거나 주차 중 긁힘·전손·침수·쌍방과실 분쟁에 대비해야 하는 초보 운전자라면 자차 담보를 유지하는 편이 안전합니다.</p>
+            <h3>단종된 중형차 SM5인데도 대물배상 한도를 2억 원이 아닌 10억 원으로 설정해야 하나요?</h3>
+            <p>대물배상 한도는 내 차량(SM5)의 중고 시세가 아니라 사고 시 파손하는 상대방 차량·시설물의 배상 책임 기준이므로 5억~10억 원 이상으로 설정하는 것이 안전합니다. 자동차보험 표준약관상 대물배상은 1사고당 한도 내에서 수리비, 교환가액, 동급 최저요금 대차료, 시세하락손해를 합산 보상하며, 고가 수입차·전기차나 다중 추돌 사고에서는 2억 원 한도를 초과할 수 있는 반면 10억 원 상향에 따른 추가 보험료 비중은 매우 작습니다.</p>
           </div>
 
           <div class="faq-item">
-            <h3>대물배상은 2억원과 10억원 중 어떤 한도로 가입하는 것이 유리한가요?</h3>
-            <p>대물배상 가입 한도를 2억원에서 10억원으로 높여도 보장 배수(5배)만큼 보험료가 뛰지 않고 통상 연간 수천원~1~2만원 내외(전체 보험료의 약 1~2% 수준)만 추가되므로 10억원 설정이 유리합니다. 고가 수입차·전기차와의 추돌이나 다중 연쇄 추돌 사고가 발생하면 1사고당 배상 합산액이 2억원을 쉽게 넘기며, 초과 손해액은 운전자 개인이 전액 배상해야 합니다.</p>
+            <h3>SM5 차량에도 첨단안전장치나 커넥티드 안전운전 할인 특약을 적용할 수 있나요?</h3>
+            <p>SM5 대부분 연식·트림은 전방충돌방지보조(AEB)나 차선이탈경고장치(LDWS)가 기본 탑재되지 않아 해당 첨단안전장치 할인 적용이 제한되지만, 내비게이션 앱(TMAP·카카오내비·네이버지도)을 연동하는 모바일 UBI 안전운전 특약은 차량 연식과 무관하게 적용할 수 있습니다. 뉴 SM5 플래티넘 이후 일부 트림에 장착된 순정 사각지대 정보시스템(BSW)의 할인 인정 여부는 보험사별 특약 약관에 따라 다르므로 가입 전 사진·사양 기준을 확인해야 합니다.</p>
           </div>
 
           <div class="faq-item">
-            <h3>SM3 접촉사고 수리비가 100만원 미만일 때 자차 보험처리를 하는 게 좋을까요?</h3>
-            <p>물적사고 할증기준금액을 200만원으로 설정했더라도 수리비 80만원을 자차로 처리하면 최저 자기부담금 20만원을 본인이 내고 보험금은 60만원만 지급되는 반면, 사고점수 0.5점이 부과되어 향후 3년간 무사고 할인이 유예됩니다. 3년 내 소액 사고가 1건 더 발생하면 1등급 할증과 사고건수별 특성요율 인상까지 겹치므로, 예상 3년 보험료 상승분과 자기부담금을 합산해 자비 수리 또는 환입제도 활용 여부를 비교해야 합니다.</p>
+            <h3>물적사고 할증기준금액을 200만 원으로 설정하면 200만 원 이하 자차 수리 시 보험료가 전혀 안 오르나요?</h3>
+            <p>물적사고 할증기준금액 200만 원 이하로 보험금이 지급되면 할인·할증 등급 점수는 0.5점이 부과되어 단일 사고만으로 등급이 하락하지는 않지만, 무사고 할인 미적용과 직전 3년 사고건수별 특성요율(건수 할증)이 별도로 작동해 갱신 보험료가 인상될 수 있습니다. 또한 자기부담금 20%(최고 50만 원) 조건에서는 총 수리비 250만 원(자기부담금 50만 원 차감 후 보험사 지급액 200만 원)이 1점 할증 여부를 가르는 실질 분기점이 됩니다.</p>
           </div>
 
           <div class="faq-item">
-            <h3>가족이나 지인이 오늘 당장 내 SM3를 운전해야 하면 운전자 범위 변경만으로 보상되나요?</h3>
-            <p>기존 자동차보험의 운전자 범위 확대나 일반 단기운전자확대특약은 원칙적으로 신청 및 차액 보험료 납입 당일 24시(다음 날 0시)부터 효력이 발생하므로 당일 운전 시 무보험 상태가 됩니다. 당일 즉시 운전이 필요할 때는 보험사가 지원하는 실시간 임시운전자특약 가능 여부를 확인하거나, 운전할 사람이 직접 가입 즉시 효력이 시작되는 원데이자동차보험을 이용해야 합니다.</p>
+            <h3>보험 기간 도중에 운전자 범위를 변경하거나 마일리지·자녀할인 특약을 추가하면 언제부터 효력이 발생하나요?</h3>
+            <p>운전자 범위·연령 한정 변경은 변경을 요청하고 추가 보험료 정산 또는 배서 절차를 완료한 시점(통상 지정 변경일 0시 또는 배서 접수 완료 즉시·익일 기준, 약관 및 채널별 상이) 이후 사고부터 적용되며, 과거 사고에는 소급되지 않습니다. 반면 마일리지 후할인 등록이나 자녀할인·가입경력 사후 인정은 보험기간 중 증빙서류를 제출하면 약관 기준에 따라 잔여 기간 일할 계산 또는 과납 보험료 환급으로 반영받을 수 있습니다.</p>
           </div>
-        </section>
-
-        <section id="sec-sources">
-          <h2>7. 공식 제도·법령 근거 및 참고 출처</h2>
-          <p>본 문서는 특정 보험사의 영리적 홍보 자료가 아닌 대한민국 자동차보험 관련 법령과 공적 감독기관·요율산출기관의 공식 제도를 바탕으로 정리되었습니다.</p>
-          <ul>
-            <li><strong>자동차손해배상 보장법 및 동법 시행령:</strong> 의무보험(대인배상Ⅰ 및 대물배상 1사고당 2,000만원 이상) 가입 의무 및 배상책임 기준</li>
-            <li><strong>금융감독원 자동차보험 표준약관:</strong> 자기차량손해 자기부담금(20%, 최저 20만원~최고 50만원), 계약 변경 책임개시 시점(당일 24시 원칙), 환입제도 및 무사고 할인·할증 등급 기준</li>
-            <li><strong>금융위원회·금융감독원 제도 개선 발표 자료:</strong> 장기렌터카 운전경력의 보험가입경력 인정, 경력단절 재가입자 등급 반영, 청년 운전자(만 19~34세) 종피보험자·군 운전병 경력인정 및 특약 안내 절차 개편(2026년 11월 시행)</li>
-            <li><strong>보험개발원 자동차보험 참조순보험요율서 및 차량모델등급 평가제도:</strong> 보험가입경력요율(1년 미만 100.0%~3년 이상 71.1%), 차량모델별 1~26등급 요율 차등화, 분기별 차량기준가액 산정 기준</li>
-            <li><strong>손해보험협회 소비자포털 공시 기준:</strong> 각 손해보험사별 마일리지 특약 정산 구조 및 할인 특약 일반 안내</li>
-          </ul>
         </section>
       </article>
     </main>
 
     <footer class="page-footer">
-      <p><strong>정보 고지 및 면책 안내:</strong> 본 페이지는 자동차보험 제도 및 SM3 차량 특성 이해를 돕기 위해 작성된 일반 정보성 안내 문서이며, 특정 보험상품의 청약 권유나 보험대리점·설계사의 개별 자문을 대체하지 않습니다. 실제 자동차보험료, 적용 할인율, 차량모델등급 및 세부 약관 조건은 가입 시점의 보험회사, 운전자 연령·사고 이력, 특약 구성에 따라 달라지므로 최종 계약 체결 전 반드시 해당 보험사의 상품설명서와 약관을 직접 확인하시기 바랍니다.</p>
+      <p><strong>공식 근거 및 참고 제도 출처:</strong> 자동차손해배상 보장법 제5조 및 같은 법 시행령 제3조(의무보험 한도), 금융감독원 자동차보험 표준약관(2026년 9월 경상환자 8주 초과 치료 심사 및 향후치료비 개편·2027년 약관 개선방안 포함), 금융위원회 자동차보험 경력인정기준 개선안, 보험개발원 차량모델별 요율차등화 제도(1~26등급)·자동차보험 차량기준가액표·참조순보험요율서, 손해보험협회 자동차보험 공시 기준.</p>
+      <p><strong>안내 및 면책 고지:</strong> 본 문서는 <time datetime="2026-12-21" data-auto-date="latest">2026년 12월 21일</time> 기준 확인된 공적 제도·약관을 바탕으로 2027년도 자동차보험 가입 및 갱신 의사결정을 돕기 위해 작성된 정보성 가이드이며, 특정 보험사의 모집·권유나 법률·손해사정 자문이 아닙니다. 실제 원 단위 보험료와 세부 특약 할인율, SM5 연식별 차량기준가액 및 차량모델등급은 가입 시점의 개별 보험사 약관과 보험개발원·손해보험협회 공식 조회 시스템을 통해 반드시 확인하시기 바랍니다.</p>
     </footer>
   </div>
 </body>
